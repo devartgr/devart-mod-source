@@ -1,8 +1,10 @@
-# DevArt Source for Joomla
+# DevArt Source
+
+> **Retired.** This extension is no longer maintained. Use [DevArt Exts](https://github.com/devartgr/devart-exts) instead.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.2%2B-green)
-![License](https://img.shields.io/badge/License-GPLv3-red)
+![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 ![Version](https://img.shields.io/badge/Version-1.0.11-orange)
 
 Lightweight Joomla 6 module for embedding trusted raw HTML, iframe, JavaScript and third-party source code directly inside module positions.
@@ -228,7 +230,7 @@ DevArt Source supports Joomla native updates via GitHub.
 
 Update server:
 
-`https://raw.githubusercontent.com/devartgr/joomla-devart-mod-source/main/update.xml`
+`https://raw.githubusercontent.com/devartgr/devart-mod-source/main/update.xml`
 
 After installation:
 
@@ -286,7 +288,7 @@ https://devart.gr
 
 GitHub Repository:
 
-https://github.com/devartgr/joomla-devart-mod-source
+https://github.com/devartgr/devart-mod-source
 
 ---
 
@@ -306,3 +308,6 @@ Users are responsible for testing the software in their own environment and main
 
 Always test on a staging environment before using in production.
 ```
+
+DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.  
+Joomla! is a registered trademark of Open Source Matters, Inc.
